@@ -68,7 +68,6 @@ class SOPRepository:
             stmt,
             SOP,
             tenant_ctx,
-            site_column="site_id",
             allow_org_wide_site_null=True,
         )
         if status:
